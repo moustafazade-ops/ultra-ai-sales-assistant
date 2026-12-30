@@ -1,5 +1,7 @@
 # ULTRA — Intelligent Sales Assistant
 
+**[Try the live demo →](https://moustafazade-ops.github.io/ultra-ai-sales-assistant/)** · No installation, sign-in or API key required.
+
 A Telegram sales assistant that looks up business information, remembers the current conversation and lets a customer request a manager. The included browser demo uses a fictional meal service called **Clover Kitchen**.
 
 **Try it offline** · [Download the project](https://github.com/moustafazade-ops/ultra-ai-sales-assistant/archive/refs/heads/main.zip), extract it and open [demo/index.html](demo/index.html) in a browser. No installation, account or API key is required.
