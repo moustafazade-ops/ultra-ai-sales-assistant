@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ULTRA — Intelligent Sales Assistant</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assistant.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <strong>ULTRA</strong><span>Intelligent Sales Assistant</span>
+    <small>Offline demo</small>
+  </header>
+  <main>
+    <section aria-label="Sales conversation">
+      <nav><b>Clover Kitchen</b><button id="reset"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg>New chat</button></nav>
+      <div id="thread">
+        <div id="welcome">
+          <h1>What’s on the menu?</h1>
+          <p>Ask me about meal plans, prices or delivery.</p>
+          <div id="examples">
+            <button>Compare the two plans</button>
+            <button>What’s included in Duo?</button>
+            <button>When do you deliver?</button>
+            <button>I’d like to place an order</button>
+          </div>
+        </div>
+        <div id="messages" role="log" aria-label="Messages"></div>
+      </div>
+      <form>
+        <input aria-label="Message" maxlength="400" placeholder="Ask a question…" autocomplete="off" required>
+        <button aria-label="Send message"><svg viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></button>
+      </form>
+      <footer>Fictional business · Messages stay in this tab</footer>
+    </section>
+    <aside aria-label="Knowledge base">
+      <div class="cover">
+        <div><span>Clover Kitchen</span><h2>Handbook</h2></div>
+        <svg viewBox="0 0 180 152" aria-hidden="true">
+          <g stroke="#183c32" stroke-width="2.8" stroke-linejoin="round">
+            <path fill="#d9ed9a" d="M64 96Q8 71 23 47Q30 39 40 49Q37 19 58 27Q70 29 70 49Q88 31 94 47L92 92Z"/>
+            <path fill="#f7f6f0" d="M48 48 76 92M59 66 59 48M63 73 41 66"/>
+            <path fill="#f3b667" d="M84 88 151 6Q156 3 157 9L105 91ZM94 98 168 27Q175 24 172 31L111 97Z"/>
+            <circle cx="111" cy="76" r="30" fill="#fa7552"/>
+            <path fill="#75a168" d="M112 53 95 48 103 57 92 63 109 61 115 71 117 58 132 54 119 52 121 40Z"/>
+            <path fill="#75a168" d="M48 94Q90 28 105 91Z"/>
+            <path fill="#fff9e5" d="M23 84Q39 139 90 139T157 84Z"/>
+            <path fill="none" d="M30 100H150M51 85Q60 123 78 137M79 85 85 138M107 85 98 138M135 85Q124 125 111 135"/>
+            <rect x="17" y="80" width="146" height="12" rx="6" fill="#fff9e5"/>
+          </g>
+        </svg>
+      </div>
+      <div id="context" aria-live="polite"></div>
+      <div id="sources"></div>
+    </aside>
+  </main>
+</body>
+</html>

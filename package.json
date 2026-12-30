@@ -1,0 +1,11 @@
+{
+  "name": "ultra-ai-sales-assistant",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node preview.js",
+    "test": "node --test",
+    "catalog": "node export-catalog.js"
+  },
+  "engines": { "node": ">=20" }
+}
